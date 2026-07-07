@@ -16,3 +16,27 @@ PostgreSQL Data Warehouse
       │
       ▼
 Power BI / Tableau
+
+ Amazon API
+                 |
+             Shopify API
+                 |
+             Alibaba API
+                 |
+                 ↓
+          Airflow Pipeline
+                 |
+        ------------------
+        |                |
+   Raw Storage       Data Quality
+     (S3)            Checks
+        |
+        ↓
+    PostgreSQL
+   Data Warehouse
+        |
+        ↓
+ Analytics Engine
+        |
+        ↓
+ Web Application
